@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nerora - Women Empowerment</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #160d22, #49205f, #25112f);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+nav {
+    margin: 25px auto;
+    width: 85%;
+    padding: 20px 30px;
+    border: 1px solid #60406f;
+    border-radius: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    background: linear-gradient(45deg, #ff1684, #a42cff);
+    padding: 15px 20px;
+    border-radius: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-button {
+    background: linear-gradient(45deg, #e91e87, #7d21ed);
+    padding: 18px 30px;
+    border-radius: 40px;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    max-width: 850px;
+    margin: 150px auto 80px;
+    padding: 20px;
+}
+
+.tagline {
+    color: #ff579e;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 10vw, 100px);
+    line-height: 1.05;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #ff527f, #ff398c);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.description {
+    color: #c5b3d1;
+    font-size: 23px;
+    line-height: 1.8;
+    margin-bottom: 60px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    padding: 22px 55px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1px solid #694b7b;
+    transition: 0.3s;
+}
+
+.primary {
+    background: linear-gradient(45deg, #ff176e, #ec087f);
+    border: none;
+    box-shadow: 0 10px 35px #ff168744;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    opacity: 0.85;
+}
+
+/* About section */
+
+.about {
+    text-align: center;
+    padding: 70px 20px;
+    background: #ffffff0b;
+}
+
+.about h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #c5b3d1;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Services */
+
+.services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #704c82;
+    border-radius: 20px;
+    padding: 35px 20px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #ff70ad;
+}
+
+.card p {
+    color: #c5b3d1;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #c5b3d1;
+    border-top: 1px solid #60406f;
+}
+
+/* Mobile responsive */
+
+@media(max-width: 600px) {
+
+    nav {
+        width: 94%;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+        gap: 8px;
+    }
+
+    .logo-icon {
+        padding: 12px;
+    }
+
+    .nav-button {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    .hero {
+        margin-top: 100px;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .btn {
+        width: 90%;
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">
+        <span class="logo-icon">N</span>
+        <span>nerora</span>
+    </div>
+
+    <a href="#about" class="nav-button">Get started ↗</a>
+</nav>
+
+<!-- Main section -->
+<section class="hero">
+
+    <div class="tagline">
+        ● WOMEN × INDEPENDENCE
+    </div>
+
+    <h1>
+        Work<br>
+        should<br>
+        meet <span class="highlight">you.</span>
+    </h1>
+
+    <p class="description">
+        Turn your tailoring, baking, and handicraft
+        skills into flexible earnings with verified
+        direct orders.
+    </p>
+
+    <div class="buttons">
+        <a href="#services" class="btn primary">
+            Start Earning ↗
+        </a>
+
+        <a href="#login" class="btn">
+            Log in
+        </a>
+    </div>
+
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+
+    <h2>Empowering Women</h2>
+
+    <p>
+        Nerora is a platform designed to support
+        women who want to become financially
+        independent by working from home.
+        We connect talented women with customers
+        who value their skills and creativity.
+    </p>
+
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+
+    <h2>Explore Your Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div style="font-size:40px">🧵</div>
+            <h3>Tailoring</h3>
+            <p>Earn through stitching,
+            designing and clothing orders.</p>
+        </div>
+
+        <div class="card">
+            <div style="font-size:40px">🎂</div>
+            <h3>Baking</h3>
+            <p>Turn your baking talent
+            into home-based business opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div style="font-size:40px">🎨</div>
+            <h3>Handicrafts</h3>
+            <p>Showcase your creativity
+            through handmade products.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Login section -->
+<section class="about" id="login">
+    <h2>Join Nerora Today</h2>
+    <p>
+        Your skills deserve recognition.
+        Start your journey towards independence.
+    </p>
+    <br>
+    <a href="mailto:nerora@example.com"
+       class="btn primary">
+       Contact Us ↗
+    </a>
+</section>
+
+<footer>
+    © 2026 Nerora. Empowering Women.
+</footer>
+
+</body>
+</html>
